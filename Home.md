@@ -1,5 +1,5 @@
 # Welcome to the Game wiki!
-
+So in this wiki we'll be posting updates on the game (after 0.1 releases).
 ## About
 
 This is a project which I am working on.
