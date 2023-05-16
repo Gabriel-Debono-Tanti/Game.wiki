@@ -18,3 +18,5 @@ For Linux it is also two commands to run the Linux port.
 2. Then direct it to the executable using `cd` and write or copy `chmod +x Game` Which will give it permissions to execute
 3. Run the game.
 
+# Updates
+(by 0.2 the game will not need any extra commands to run except Linux since you still need permissions to execute)
