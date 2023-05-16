@@ -1,5 +1,5 @@
 # Soundtrack
-Here will be written the names of the tracks and their composers
+Soundtrack and Composers:
 
 Mellow Waters (Main) - Gabriel Debono Tanti
 
